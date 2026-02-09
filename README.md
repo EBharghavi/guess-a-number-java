@@ -1,60 +1,58 @@
-# guess-a-number-java
-Java console-based number guessing game using Random and Scanner classes.
+# 🎯 Guess a Number Game (Java)
 
-📌 Project Description
+## 📌 Project Description
+Guess a Number Game is a simple Java console-based application where the computer randomly selects a number between **1 and 100**, and the player tries to guess it. The program provides helpful hints such as **“Too high”** or **“Too low”** until the correct number is guessed.
 
-Guess a Number Game is a simple Java console-based application where the computer randomly selects a number between 1 and 100, and the player tries to guess it. The program provides hints like “Too high” or “Too low” until the correct number is guessed.
+This project is beginner-friendly and helps learners understand fundamental Java concepts including loops, conditional statements, random number generation, and user input handling.
 
-This project is beginner-friendly and helps understand Java basics such as loops, conditionals, random number generation, and user input.
+---
 
-🛠️ Technologies Used
+## 🎯 Objective
+- To create a simple interactive console game using Java  
+- To understand random number generation  
+- To practice loops and conditional statements  
+- To handle user input using the `Scanner` class  
 
-Language: Java
+---
 
-Concepts:
+## 🛠️ Technologies Used
+- **Programming Language:** Java  
+- **Development Tools:** JDK, VS Code / Command Prompt  
 
-Random number generation
+### Java Concepts Used
+- Random number generation (`Random` class)
+- Looping (`while`)
+- Conditional statements (`if-else`)
+- User input (`Scanner` class)
 
-Loops (while)
+---
 
-Conditional statements (if-else)
+## 🎮 How the Game Works
+1. The system generates a random number between **1 and 100**.
+2. The user is prompted to guess the number.
+3. The program provides feedback:
+   - 🔼 Too high  
+   - 🔽 Too low
+4. The user continues guessing until the correct number is entered.
+5. A congratulatory message is displayed once the correct number is guessed.
 
-User input using Scanner
+---
 
-🎮 How the Game Works
-
-The system generates a random number between 1 and 100.
-
-The user is prompted to guess the number.
-
-The program gives feedback:
-
-🔼 Too high
-
-🔽 Too low
-
-The game continues until the correct number is guessed.
-
-A congratulatory message is displayed when the user wins.
-
-▶️ How to Run the Program
-
-Install Java JDK
-
-Save the file as guessANumber.java
-
-Open terminal / command prompt
-
-Compile the program:
-
-javac guessANumber.java
-
-
-Run the program:
-
+## ▶️ How to Run the Program
+1. Install **Java JDK**
+2. Save the program as `guessANumber.java`
+3. Open terminal or command prompt
+4. Compile the program:
+   ```bash
+   javac guessANumber.java
+5. Run the program:
+```bash
 java guessANumber
 
-📄 Sample Output
+```
+
+---
+## 📄 Sample Output
 Welcome to Guess a Number Game!
 Guess a number between 1 and 100:
 50
@@ -66,12 +64,49 @@ Guess a number between 1 and 100:
 37
 Congratulations! You guessed the number 37
 
-✅ Features
+---
 
-Random number generation
+## ✅ Features
+- Generates a random number every time the game starts
 
-Unlimited attempts until success
+- Provides instant feedback for each guess
 
-Simple and user-friendly
+- Unlimited attempts until the correct number is guessed
 
-Beginner-level Java project
+- Simple and user-friendly console interface
+
+- Suitable for beginners learning Java
+
+---
+
+## 📈 Advantages
+- Improves logical thinking and problem-solving skills
+
+- Strengthens core Java fundamentals
+
+- Easy to understand, modify, and extend
+
+- Ideal for mini projects and lab assignments
+
+---
+
+## 🚀 Future Enhancements
+- Display the number of attempts taken
+
+- Limit the number of guesses
+
+- Add difficulty levels (Easy / Medium / Hard)
+
+- Provide a restart or replay option
+
+- Develop a GUI version using Java Swing or JavaFX
+
+
+
+
+
+
+
+
+
+
